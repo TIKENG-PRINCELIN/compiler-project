@@ -3,7 +3,7 @@
 
 #include <stdio.h>
 
-/* Write the assembly for th whole program to 'out'.
+/* Write the assembly for th whole proram to 'out'.
    Run it after allocate_registers(). */
 void generate_asm(FILE *out, int nregs);
 
