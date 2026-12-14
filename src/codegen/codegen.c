@@ -7,7 +7,7 @@
 #include "regalloc.h"
 #include "codegen.h"
 
-/* Wrte a float constant so that it never looks like an int: 2.0, not 2. */
+/* Wrte a float constt s that it never looks like an int: 2.0, not 2. */
 static void format_float(char *buf, size_t size, double v) {
     snprintf(buf, size, "%g", v);
     if (!strchr(buf, '.') && !strchr(buf, 'e') && !strchr(buf, 'n')) {
